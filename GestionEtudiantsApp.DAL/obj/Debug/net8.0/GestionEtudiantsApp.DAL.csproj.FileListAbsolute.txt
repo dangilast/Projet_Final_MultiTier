@@ -1,0 +1,26 @@
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\bin\Debug\net8.0\GestionEtudiantsApp.DAL.deps.json
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\bin\Debug\net8.0\GestionEtudiantsApp.DAL.dll
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\bin\Debug\net8.0\GestionEtudiantsApp.DAL.pdb
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.AssemblyInfoInputs.cache
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.AssemblyInfo.cs
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.dll
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\refint\GestionEtudiantsApp.DAL.dll
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.pdb
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\ref\GestionEtudiantsApp.DAL.dll
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionE.D035330A.Up2Date
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\bin\Debug\net8.0\GestionEtudiantsApp.DAL.deps.json
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\bin\Debug\net8.0\GestionEtudiantsApp.DAL.dll
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\bin\Debug\net8.0\GestionEtudiantsApp.DAL.pdb
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.csproj.AssemblyReference.cache
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.AssemblyInfo.cs
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.dll
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\refint\GestionEtudiantsApp.DAL.dll
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionEtudiantsApp.DAL.pdb
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\ref\GestionEtudiantsApp.DAL.dll
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.DAL\obj\Debug\net8.0\GestionE.D035330A.Up2Date

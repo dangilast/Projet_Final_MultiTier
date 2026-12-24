@@ -1,0 +1,37 @@
+IF DB_ID(N'BulletinDB') IS NULL CREATE DATABASE BulletinDB;
+GO
+USE BulletinDB;
+GO
+
+--REFAIRE LA BD POUR RECOMMENCER DE ZERO
+DROP TABLE IF EXISTS Notes, Etudiants, Matieres;
+GO
+
+CREATE TABLE Etudiants (
+    IdEtudiant INT PRIMARY KEY IDENTITY(1,1),
+    Matricule NVARCHAR(20) NOT NULL UNIQUE,
+    Nom NVARCHAR(100) NOT NULL,
+    Prenom NVARCHAR(100) NOT NULL,
+    Groupe NVARCHAR(20) NOT NULL
+);
+GO
+
+CREATE TABLE Matieres (
+    IdMatiere INT PRIMARY KEY IDENTITY(1,1),
+    CodeMatiere NVARCHAR(20) NOT NULL UNIQUE,
+    NomMatiere NVARCHAR(150) NOT NULL,
+    Coefficient DECIMAL(4,2) NOT NULL CHECK (Coefficient > 0)
+);
+GO
+
+CREATE TABLE Notes (
+    IdNote INT PRIMARY KEY IDENTITY(1,1),
+    IdEtudiant INT NOT NULL REFERENCES Etudiants(IdEtudiant) ON DELETE CASCADE,
+    IdMatiere INT NOT NULL REFERENCES Matieres(IdMatiere),
+    Valeur DECIMAL(5,2) NOT NULL CHECK (Valeur BETWEEN 0 AND 100),
+    Session NVARCHAR(10) NOT NULL CHECK (Session IN ('Normale','Rattrapage'))
+);
+GO
+
+ALTER TABLE Notes ADD CONSTRAINT UQ_Notes UNIQUE (IdEtudiant, IdMatiere, Session);
+GO

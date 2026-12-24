@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Database/">
+    <File Path="Database/01_InitialDB.sql" />
+    <File Path="Database/02_Donnees.sql" />
+  </Folder>
+  <Project Path="GestionEtudiantsApp.BLL/GestionEtudiantsApp.BLL.csproj" />
+  <Project Path="GestionEtudiantsApp.DAL/GestionEtudiantsApp.DAL.csproj" />
+  <Project Path="GestionEtudiantsApp.UI/GestionEtudiantsApp.UI.csproj" />
+</Solution>

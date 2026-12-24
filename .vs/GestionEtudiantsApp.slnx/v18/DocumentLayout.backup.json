@@ -1,0 +1,342 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C7E0613-9253-1B0C-E1FE-5B3EA077F35A}|GestionEtudiantsApp.UI\\GestionEtudiantsApp.UI.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.ui\\affichage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C7E0613-9253-1B0C-E1FE-5B3EA077F35A}|GestionEtudiantsApp.UI\\GestionEtudiantsApp.UI.csproj|solutionrelative:gestionetudiantsapp.ui\\affichage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C7E0613-9253-1B0C-E1FE-5B3EA077F35A}|GestionEtudiantsApp.UI\\GestionEtudiantsApp.UI.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C7E0613-9253-1B0C-E1FE-5B3EA077F35A}|GestionEtudiantsApp.UI\\GestionEtudiantsApp.UI.csproj|solutionrelative:gestionetudiantsapp.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA7325C-43DE-D8EC-3DCE-53B204A684CE}|GestionEtudiantsApp.DAL\\GestionEtudiantsApp.DAL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.dal\\bulletindal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA7325C-43DE-D8EC-3DCE-53B204A684CE}|GestionEtudiantsApp.DAL\\GestionEtudiantsApp.DAL.csproj|solutionrelative:gestionetudiantsapp.dal\\bulletindal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.bll\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|solutionrelative:gestionetudiantsapp.bll\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.bll\\bulletinservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|solutionrelative:gestionetudiantsapp.bll\\bulletinservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.bll\\models\\notedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|solutionrelative:gestionetudiantsapp.bll\\models\\notedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.bll\\models\\moyenneetudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|solutionrelative:gestionetudiantsapp.bll\\models\\moyenneetudiant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.bll\\models\\meilleurenote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|solutionrelative:gestionetudiantsapp.bll\\models\\meilleurenote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.bll\\models\\matieredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|solutionrelative:gestionetudiantsapp.bll\\models\\matieredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.bll\\models\\lignebulletin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|solutionrelative:gestionetudiantsapp.bll\\models\\lignebulletin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.bll\\models\\etudiantdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|solutionrelative:gestionetudiantsapp.bll\\models\\etudiantdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.bll\\models\\bulletin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|solutionrelative:gestionetudiantsapp.bll\\models\\bulletin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.bll\\managers\\notemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|solutionrelative:gestionetudiantsapp.bll\\managers\\notemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.bll\\managers\\matieremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|solutionrelative:gestionetudiantsapp.bll\\managers\\matieremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.bll\\managers\\etudiantmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FD9B387-8163-0C55-5B5A-C072CEF513E0}|GestionEtudiantsApp.BLL\\GestionEtudiantsApp.BLL.csproj|solutionrelative:gestionetudiantsapp.bll\\managers\\etudiantmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0096E63-5207-411F-2649-837654E3C58A}|Database{E0096E63-5207-411F-2649-837654E3C58A}|C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\Database\\01_InitialDB.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E0096E63-5207-411F-2649-837654E3C58A}|Database{E0096E63-5207-411F-2649-837654E3C58A}|solutionrelative:Database\\01_InitialDB.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0096E63-5207-411F-2649-837654E3C58A}|Database{E0096E63-5207-411F-2649-837654E3C58A}|C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\Database\\02_Donnees.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{E0096E63-5207-411F-2649-837654E3C58A}|Database{E0096E63-5207-411F-2649-837654E3C58A}|solutionrelative:Database\\02_Donnees.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA7325C-43DE-D8EC-3DCE-53B204A684CE}|GestionEtudiantsApp.DAL\\GestionEtudiantsApp.DAL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.dal\\bulletindataset.xsd||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ABA7325C-43DE-D8EC-3DCE-53B204A684CE}|GestionEtudiantsApp.DAL\\GestionEtudiantsApp.DAL.csproj|solutionrelative:gestionetudiantsapp.dal\\bulletindataset.xsd||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA7325C-43DE-D8EC-3DCE-53B204A684CE}|GestionEtudiantsApp.DAL\\GestionEtudiantsApp.DAL.csproj|c:\\users\\admin\\onedrive - college lasalle\\1-dev. d\u0027application multi-tier\\evaluations\\projet_final\\gestionetudiantsapp\\gestionetudiantsapp.dal\\bulletindataset.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA7325C-43DE-D8EC-3DCE-53B204A684CE}|GestionEtudiantsApp.DAL\\GestionEtudiantsApp.DAL.csproj|solutionrelative:gestionetudiantsapp.dal\\bulletindataset.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 76,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NoteDto.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\NoteDto.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.BLL\\Models\\NoteDto.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\NoteDto.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.BLL\\Models\\NoteDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:16:48.281Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MeilleureNote.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\MeilleureNote.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.BLL\\Models\\MeilleureNote.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\MeilleureNote.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.BLL\\Models\\MeilleureNote.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:16:45.108Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MatiereDto.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\MatiereDto.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.BLL\\Models\\MatiereDto.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\MatiereDto.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.BLL\\Models\\MatiereDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:16:44.039Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BulletinService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\BulletinService.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.BLL\\BulletinService.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\BulletinService.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.BLL\\BulletinService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:10:49.594Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\ValidationException.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.BLL\\ValidationException.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\ValidationException.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.BLL\\ValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:11:57.901Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BulletinDAL.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.DAL\\BulletinDAL.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.DAL\\BulletinDAL.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.DAL\\BulletinDAL.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.DAL\\BulletinDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T23:06:30.108Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Affichage.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.UI\\Affichage.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.UI\\Affichage.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.UI\\Affichage.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.UI\\Affichage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T23:07:19.409Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.UI\\Program.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.UI\\Program.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.UI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T23:07:49.227Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LigneBulletin.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\LigneBulletin.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.BLL\\Models\\LigneBulletin.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\LigneBulletin.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.BLL\\Models\\LigneBulletin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:16:43.016Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EtudiantDto.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\EtudiantDto.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.BLL\\Models\\EtudiantDto.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\EtudiantDto.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.BLL\\Models\\EtudiantDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:16:41.956Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Bulletin.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\Bulletin.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.BLL\\Models\\Bulletin.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\Bulletin.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.BLL\\Models\\Bulletin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:16:40.943Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "01_InitialDB.sql",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\Database\\01_InitialDB.sql",
+              "RelativeDocumentMoniker": "Database\\01_InitialDB.sql",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\Database\\01_InitialDB.sql",
+              "RelativeToolTip": "Database\\01_InitialDB.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-24T01:12:38.018Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "02_Donnees.sql ",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\Database\\02_Donnees.sql",
+              "RelativeDocumentMoniker": "Database\\02_Donnees.sql",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\Database\\02_Donnees.sql",
+              "RelativeToolTip": "Database\\02_Donnees.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-24T01:13:21.372Z",
+              "OwnerCaption": "%2 "
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MoyenneEtudiant.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\MoyenneEtudiant.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.BLL\\Models\\MoyenneEtudiant.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Models\\MoyenneEtudiant.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.BLL\\Models\\MoyenneEtudiant.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:11:42.792Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NoteManager.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Managers\\NoteManager.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.BLL\\Managers\\NoteManager.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Managers\\NoteManager.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.BLL\\Managers\\NoteManager.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAjwEIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:11:47.242Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MatiereManager.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Managers\\MatiereManager.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.BLL\\Managers\\MatiereManager.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Managers\\MatiereManager.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.BLL\\Managers\\MatiereManager.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:11:38.892Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EtudiantManager.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Managers\\EtudiantManager.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.BLL\\Managers\\EtudiantManager.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.BLL\\Managers\\EtudiantManager.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.BLL\\Managers\\EtudiantManager.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAFAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:11:34.071Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BulletinDataSet.xsd",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.DAL\\BulletinDataSet.xsd",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.DAL\\BulletinDataSet.xsd",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.DAL\\BulletinDataSet.xsd",
+              "RelativeToolTip": "GestionEtudiantsApp.DAL\\BulletinDataSet.xsd",
+              "ViewState": "AgIAAF0AAAAAAAAAAAD4v3AAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-12-24T01:10:39.05Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BulletinDataSet.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.DAL\\BulletinDataSet.Designer.cs",
+              "RelativeDocumentMoniker": "GestionEtudiantsApp.DAL\\BulletinDataSet.Designer.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive - College LaSalle\\1-Dev. d\u0027application multi-tier\\Evaluations\\Projet_Final\\GestionEtudiantsApp\\GestionEtudiantsApp.DAL\\BulletinDataSet.Designer.cs",
+              "RelativeToolTip": "GestionEtudiantsApp.DAL\\BulletinDataSet.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T01:09:16.162Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

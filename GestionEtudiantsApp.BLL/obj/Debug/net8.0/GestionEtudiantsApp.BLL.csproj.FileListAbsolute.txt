@@ -1,0 +1,30 @@
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\bin\Debug\net8.0\GestionEtudiantsApp.BLL.deps.json
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\bin\Debug\net8.0\GestionEtudiantsApp.BLL.dll
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\bin\Debug\net8.0\GestionEtudiantsApp.BLL.pdb
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\bin\Debug\net8.0\GestionEtudiantsApp.DAL.dll
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\bin\Debug\net8.0\GestionEtudiantsApp.DAL.pdb
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.AssemblyInfoInputs.cache
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.AssemblyInfo.cs
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionE.DC681153.Up2Date
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.dll
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\refint\GestionEtudiantsApp.BLL.dll
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.pdb
+C:\Users\admin\Downloads\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\ref\GestionEtudiantsApp.BLL.dll
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\bin\Debug\net8.0\GestionEtudiantsApp.BLL.deps.json
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\bin\Debug\net8.0\GestionEtudiantsApp.BLL.dll
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\bin\Debug\net8.0\GestionEtudiantsApp.BLL.pdb
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\bin\Debug\net8.0\GestionEtudiantsApp.DAL.dll
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\bin\Debug\net8.0\GestionEtudiantsApp.DAL.pdb
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.csproj.AssemblyReference.cache
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.AssemblyInfoInputs.cache
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.AssemblyInfo.cs
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.csproj.CoreCompileInputs.cache
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionE.DC681153.Up2Date
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.dll
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\refint\GestionEtudiantsApp.BLL.dll
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\GestionEtudiantsApp.BLL.pdb
+C:\Users\admin\OneDrive - College LaSalle\1-Dev. d'application multi-tier\Evaluations\Projet_Final\GestionEtudiantsApp\GestionEtudiantsApp.BLL\obj\Debug\net8.0\ref\GestionEtudiantsApp.BLL.dll

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="BulletinDataSet" targetNamespace="http://tempuri.org/BulletinDataSet.xsd" xmlns:mstns="http://tempuri.org/BulletinDataSet.xsd" xmlns="http://tempuri.org/BulletinDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:element name="BulletinDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Etudiants">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IdEtudiant" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" type="xs:int" />
+              <xs:element name="Matricule">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Nom">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Prenom">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Groupe">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Matieres">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IdMatiere" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" type="xs:int" />
+              <xs:element name="CodeMatiere">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="NomMatiere">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="150" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Coefficient" type="xs:decimal" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Notes">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IdNote" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" type="xs:int" />
+              <xs:element name="IdEtudiant" type="xs:int" />
+              <xs:element name="IdMatiere" type="xs:int" />
+              <xs:element name="Valeur" type="xs:decimal" />
+              <xs:element name="Session">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="PK_Etudiants" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Etudiants" />
+      <xs:field xpath="mstns:IdEtudiant" />
+    </xs:unique>
+    <xs:unique name="UQ_Matricule">
+      <xs:selector xpath=".//mstns:Etudiants" />
+      <xs:field xpath="mstns:Matricule" />
+    </xs:unique>
+    <xs:unique name="PK_Matieres" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Matieres" />
+      <xs:field xpath="mstns:IdMatiere" />
+    </xs:unique>
+    <xs:unique name="UQ_CodeMatiere">
+      <xs:selector xpath=".//mstns:Matieres" />
+      <xs:field xpath="mstns:CodeMatiere" />
+    </xs:unique>
+    <xs:unique name="PK_Notes" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Notes" />
+      <xs:field xpath="mstns:IdNote" />
+    </xs:unique>
+    <xs:unique name="UQ_Notes">
+      <xs:selector xpath=".//mstns:Notes" />
+      <xs:field xpath="mstns:IdEtudiant" />
+      <xs:field xpath="mstns:IdMatiere" />
+      <xs:field xpath="mstns:Session" />
+    </xs:unique>
+    <xs:keyref name="Etudiant_Notes" refer="PK_Etudiants">
+      <xs:selector xpath=".//mstns:Notes" />
+      <xs:field xpath="mstns:IdEtudiant" />
+    </xs:keyref>
+    <xs:keyref name="Matiere_Notes" refer="PK_Matieres" msdata:DeleteRule="None">
+      <xs:selector xpath=".//mstns:Notes" />
+      <xs:field xpath="mstns:IdMatiere" />
+    </xs:keyref>
+  </xs:element>
+</xs:schema>
